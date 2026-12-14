@@ -58,6 +58,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
 | [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Ensina a analisar falhas de segurança, avaliar riscos e aplicar medidas defensivas | "Identifiquei um possível SQL Injection no meu código, como analiso?" |
+| [Security Gatekeeper](skills/security-gatekeeper/SKILL.md) | Revisa a segurança de códigos, diffs e projetos com foco em evidências e melhorias defensivas | "Faz uma revisão de segurança no meu projeto antes do merge?" |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
